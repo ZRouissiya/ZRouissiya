@@ -226,6 +226,28 @@ def contributions(data):
     save("contributions.svg", 900, 182, body, f"{total} contributions in the last year")
 
 
+def stack():
+    body = []
+    y = 14
+    for row, (area, tools) in enumerate(CONFIG["stack"]):
+        accent = row < 2
+        chips = []
+        x, line = 270, 0
+        for tool in tools:
+            width = round(len(tool) * 7.8) + 22
+            if x + width > 870:
+                x, line = 270, line + 1
+            top = y + line * 32
+            chips.append(rect(x, top, width, 24, RED if accent else PANEL, f'stroke="{RED if accent else RULE}"'))
+            chips.append(text(x + width / 2, top + 16, tool, 13, MONO, BG if accent else INK, "middle", f'textLength="{width - 22}" lengthAdjust="spacingAndGlyphs"'))
+            x += width + 8
+        height = (line + 1) * 32
+        body.append(group([text(30, y + 16, f"{row + 1:02d}", 11, MONO, RED), text(62, y + 17, area, 16, extra='font-weight="bold"'), *chips], row * 0.15))
+        body.append(rect(30, y + height + 2, 840, 1, RULE))
+        y += height + 14
+    save("stack.svg", 900, y, body, "Technical stack: " + ", ".join(tool for _, tools in CONFIG["stack"] for tool in tools))
+
+
 def selected_repos(data):
     nodes = data["repositories"]["nodes"]
     by_name = {repo["name"]: repo for repo in nodes}
@@ -246,6 +268,8 @@ def readme(repos):
         image("masthead.svg", CONFIG["name"]),
         image("ticker.svg", "Toolbox"),
         image("lead.svg", CONFIG["lead"]["title"]),
+        image("section-stack.svg", "Technical stack"),
+        image("stack.svg", "Technical stack"),
         image("section-repos.svg", "Selected repositories"),
         f"<p>{cards}</p>",
         image("section-languages.svg", "Languages"),
@@ -267,6 +291,8 @@ def build(data):
     masthead(data, stars, updated)
     ticker()
     lead()
+    section("section-stack.svg", "TECHNICAL STACK", "DEVSECOPS AND CLOUD")
+    stack()
     section("section-repos.svg", "SELECTED REPOSITORIES", f"{len(repos)} PLATES")
     for index, repo in enumerate(repos):
         card(index, repo)

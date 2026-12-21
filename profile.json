@@ -25,18 +25,20 @@
     ]
   ],
   "ticker": [
-    "GITOPS",
-    "DOCKER",
+    "DEVSECOPS",
+    "TRIVY",
+    "SONARQUBE",
+    "VAULT",
     "KUBERNETES",
-    "HELM",
-    "JENKINS",
-    "GITHUB ACTIONS",
+    "ARGO CD",
     "TERRAFORM",
     "ANSIBLE",
     "ORACLE CLOUD",
     "AWS",
-    "CLOUDFLARE",
-    "POSTGRESQL"
+    "AZURE",
+    "GOOGLE CLOUD",
+    "PROXMOX",
+    "OPENSTACK"
   ],
   "lead": {
     "title": "OCI Project: a banking platform on Oracle Cloud",
@@ -68,5 +70,107 @@
     "Oracle Cloud Infrastructure DevOps Professional",
     "Oracle Cloud Infrastructure Foundations Associate",
     "Cisco and ALX credentials"
+  ],
+  "stack": [
+    [
+      "DevSecOps",
+      [
+        "Trivy",
+        "SonarQube",
+        "OWASP ZAP",
+        "OWASP Dependency-Check",
+        "Gitleaks",
+        "HashiCorp Vault"
+      ]
+    ],
+    [
+      "Identity and Compliance",
+      [
+        "IAM",
+        "Keycloak",
+        "OAuth 2.0",
+        "JWT",
+        "TLS",
+        "ISO/IEC 27001",
+        "GDPR"
+      ]
+    ],
+    [
+      "Cloud",
+      [
+        "Oracle Cloud",
+        "AWS",
+        "Google Cloud",
+        "Azure",
+        "Scaleway",
+        "Cloudflare"
+      ]
+    ],
+    [
+      "Private Cloud",
+      [
+        "Proxmox",
+        "OpenStack"
+      ]
+    ],
+    [
+      "Infrastructure as Code",
+      [
+        "Terraform",
+        "Ansible"
+      ]
+    ],
+    [
+      "Containers",
+      [
+        "Docker",
+        "Docker Compose",
+        "Kubernetes",
+        "Helm"
+      ]
+    ],
+    [
+      "CI/CD and GitOps",
+      [
+        "GitHub Actions",
+        "Jenkins",
+        "Argo CD",
+        "Flux"
+      ]
+    ],
+    [
+      "Observability",
+      [
+        "Prometheus",
+        "Grafana",
+        "Elasticsearch",
+        "Logstash",
+        "Kibana"
+      ]
+    ],
+    [
+      "Systems and Network",
+      [
+        "Linux",
+        "Bash",
+        "TCP/IP",
+        "DNS",
+        "DHCP",
+        "SSH",
+        "VPN",
+        "Traefik"
+      ]
+    ],
+    [
+      "Code and Data",
+      [
+        "Python",
+        "Java",
+        "Spring Boot",
+        "PostgreSQL",
+        "MySQL",
+        "Kafka"
+      ]
+    ]
   ]
 }
