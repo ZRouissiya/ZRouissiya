@@ -1,0 +1,72 @@
+{
+  "login": "ZRouissiya",
+  "name": "Mohamed Zouhair Rouissiya",
+  "title": "The Zouhair Dispatch",
+  "headline": [
+    "Student engineer ships",
+    "from commit to production"
+  ],
+  "intro": [
+    "Big Data and Cloud Computing at ENSET Mohammedia.",
+    "Builds infrastructure for real products."
+  ],
+  "brief": [
+    [
+      "Focus",
+      "DevOps and cloud"
+    ],
+    [
+      "Certified",
+      "OCI DevOps Professional"
+    ],
+    [
+      "Status",
+      "Open to DevOps roles"
+    ]
+  ],
+  "ticker": [
+    "GITOPS",
+    "DOCKER",
+    "KUBERNETES",
+    "HELM",
+    "JENKINS",
+    "GITHUB ACTIONS",
+    "TERRAFORM",
+    "ANSIBLE",
+    "ORACLE CLOUD",
+    "AWS",
+    "CLOUDFLARE",
+    "POSTGRESQL"
+  ],
+  "lead": {
+    "title": "OCI Project: a banking platform on Oracle Cloud",
+    "lines": [
+      "BDCC Bank, a Spring Boot and React microservices app migrated to OCI.",
+      "Terraform provisions the infrastructure, Helm deploys to Kubernetes (OKE),",
+      "and a Jenkins pipeline tests, builds and ships every image."
+    ],
+    "stages": [
+      "COMMIT",
+      "TEST",
+      "VALIDATE",
+      "OCIR",
+      "DEPLOY"
+    ],
+    "tech": "Terraform / OKE / Helm / Jenkins / Kafka / Keycloak / MySQL HeatWave / Vault / Prometheus / Grafana"
+  },
+  "featured": [],
+  "exclude_languages": [
+    "Cython",
+    "Jupyter Notebook"
+  ],
+  "links": {
+    "LinkedIn": "https://www.linkedin.com/in/mohamed-zouhair-rouissiya-046556248/",
+    "Email": "mailto:rouissiyazh@gmail.com",
+    "GitHub": "https://github.com/ZRouissiya"
+  },
+  "credentials": [
+    "Oracle Cloud Infrastructure DevOps Professional",
+    "Oracle Cloud Infrastructure Foundations Associate",
+    "Cisco and ALX credentials"
+  ]
+}
