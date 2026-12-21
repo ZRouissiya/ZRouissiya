@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="62" viewBox="0 0 900 62" role="img" aria-label="CONTRIBUTION ACTIVITY"><style>
+.in{animation:rise .8s ease-out both}
+.draw{animation:draw 1.2s ease-out both;transform-box:fill-box;transform-origin:left}
+.grow{animation:draw 1.6s .4s cubic-bezier(.2,.7,.2,1) both;transform-box:fill-box;transform-origin:left}
+.blink{animation:blink 1.4s steps(1) infinite}
+.ticker{animation:ticker 30s linear infinite}
+.press{animation:press 9s linear infinite}
+.cell{animation:ink 9s linear infinite}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes blink{50%{opacity:.15}}
+@keyframes press{from{transform:translateX(0)}to{transform:translateX(832px)}}
+@keyframes ink{0%{opacity:1}4%{opacity:.25}12%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect x="0" y="0" width="900" height="62" fill="#0e0d0c" /><rect x="30" y="14" width="840" height="3" fill="#f1e9da" class="draw"/><text x="30" y="42" font-family="Georgia, 'Times New Roman', serif" font-size="18" fill="#f1e9da" text-anchor="start" font-weight="bold">CONTRIBUTION ACTIVITY</text><text x="870" y="42" font-family="Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#948b7d" text-anchor="end" >LAST 52 WEEKS</text><rect x="30" y="54" width="840" height="1" fill="#3a352f" /></svg>
