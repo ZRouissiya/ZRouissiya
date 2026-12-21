@@ -4,9 +4,13 @@
 
 <img src="assets/lead.svg" width="100%" alt="OCI Project: a banking platform on Oracle Cloud">
 
+<img src="assets/section-stack.svg" width="100%" alt="Technical stack">
+
+<img src="assets/stack.svg" width="100%" alt="Technical stack">
+
 <img src="assets/section-repos.svg" width="100%" alt="Selected repositories">
 
-<p><a href="https://github.com/ZRouissiya/AirBnB_clone_v3"><img src="assets/repo-1.svg" width="50%" alt="AirBnB_clone_v3"></a><a href="https://github.com/ZRouissiya/StageScrap"><img src="assets/repo-2.svg" width="50%" alt="StageScrap"></a><a href="https://github.com/ZRouissiya/DocumentScanner"><img src="assets/repo-3.svg" width="50%" alt="DocumentScanner"></a></p>
+<p><a href="https://github.com/ZRouissiya/OCI-project"><img src="assets/repo-1.svg" width="50%" alt="OCI-project"></a><a href="https://github.com/ZRouissiya/FacialRecognitionAttendancyMarking"><img src="assets/repo-2.svg" width="50%" alt="FacialRecognitionAttendancyMarking"></a><a href="https://github.com/ZRouissiya/AirBnB_clone_v3"><img src="assets/repo-3.svg" width="50%" alt="AirBnB_clone_v3"></a></p>
 
 <img src="assets/section-languages.svg" width="100%" alt="Languages">
 
